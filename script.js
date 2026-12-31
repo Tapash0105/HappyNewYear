@@ -11,7 +11,7 @@
   // Edit wish.json to change the greeting. Defaults keep the page working offline too.
   const defaultWish = {
     intro: "A little wish from the heart of your Ram Ji",
-    message: "May this new year bring you closer to your dreams, fill your days with happiness, your heart with peace, and your life with good health, success and countless beautiful moments. Keep that killer smile always on ur face☺️",
+    message: "May this new year bring you closer to your dreams, fill your days with happiness, your heart with peace, and your life with good health, success and countless beautiful moments. Keep that killer smile always on ur face my Devi☺️",
     closing: "Here's to new beginnings, bigger dreams and a brighter tomorrow!",
     signature: "With warm wishes & good vibes"
   };
