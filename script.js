@@ -34,7 +34,7 @@
   function makeHearts() {
     if (reducedMotion) return;
     const symbols = ["♥", "♡", "❤"];
-    const colors = ["#ffe3ec", "#f6b9ca", "#fff0d7", "#ffd4d4"];
+    const colors = ["#ff0000","#e60026","#dc143c","#b30000","#ff1744","#ff4d6d","#ff6b81","#f6b9ca"];
     for (let i = 0; i < 26; i++) {
       const heart = document.createElement("span");
       heart.className = "heart";
